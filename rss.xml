@@ -6,9 +6,16 @@
   <description>여수 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://yeosu.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 27 Nov 2026 09:20:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>여천고등학교 학부모님이 묻는, 고전 문학 어휘를 몰라서 지문 이해를 못 하는 아이</title>
+    <link>https://yeosu.slovrest.com/blog/yeosu-yeocheon-hs-gojeon-eohwi-mollaseo-ihae-motanda.html</link>
+    <guid>https://yeosu.slovrest.com/blog/yeosu-yeocheon-hs-gojeon-eohwi-mollaseo-ihae-motanda.html</guid>
+    <description>현대문학은 그런대로 읽는데 고전 문학만 보면 낱말부터 막혀서 지문 전체를 이해 못 하는 경우가 많아요. 여천고등학교 학생이 고전 어휘를 익히는 연습법을 정리했어요.</description>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>여수아리울중학교 학부모님이 묻는 아는 영어 단어인데 문장에서는 뜻이 안 통하는 아이</title>
     <link>https://yeosu.slovrest.com/blog/yeosu-ariul-ms-aneun-daneo-dareun-tteut.html</link>
