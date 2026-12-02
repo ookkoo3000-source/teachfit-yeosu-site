@@ -6,9 +6,16 @@
   <description>여수 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://yeosu.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>여수충무고등학교 학부모님이 묻는 수학 선행은 했는데 학교 시험 점수가 낮을 때</title>
+    <link>https://yeosu.slovrest.com/blog/yeosu-chungmu-hs-seonhaeng-haenneunde-naesin-natda.html</link>
+    <guid>https://yeosu.slovrest.com/blog/yeosu-chungmu-hs-seonhaeng-haenneunde-naesin-natda.html</guid>
+    <description>수학 선행을 몇 학기 앞서 했는데 정작 지금 배우는 단원의 학교 시험 점수는 낮은 고등학생이 있어요. 여수충무고등학교 학생처럼 선행과 현행 점수가 따로 노는 아이가 원인을 찾고 공부 순서를 다시 잡는 방법을 정리했어요.</description>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>여천고등학교 학부모님이 묻는, 고전 문학 어휘를 몰라서 지문 이해를 못 하는 아이</title>
     <link>https://yeosu.slovrest.com/blog/yeosu-yeocheon-hs-gojeon-eohwi-mollaseo-ihae-motanda.html</link>
