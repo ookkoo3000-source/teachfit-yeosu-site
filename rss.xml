@@ -6,9 +6,16 @@
   <description>여수 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://yeosu.slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>여도중학교 학부모님이 묻는 최대공약수와 최소공배수, 문제에서 무엇을 구할지 모르는 아이</title>
+    <link>https://yeosu.slovrest.com/blog/yeosu-yeodo-ms-choedae-gongyaksu-choeso-gongbaesu-hwalyong.html</link>
+    <guid>https://yeosu.slovrest.com/blog/yeosu-yeodo-ms-choedae-gongyaksu-choeso-gongbaesu-hwalyong.html</guid>
+    <description>최대공약수와 최소공배수는 구할 줄 아는데, 문장으로 된 문제에서는 둘 중 무엇을 써야 할지 모르는 중학생이 많아요. 여도중학교 학생처럼 활용 문제에서 막히는 아이가 문제 속 표현으로 구분하는 방법을 정리했어요.</description>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>여수충무고등학교 학부모님이 묻는 수학 선행은 했는데 학교 시험 점수가 낮을 때</title>
     <link>https://yeosu.slovrest.com/blog/yeosu-chungmu-hs-seonhaeng-haenneunde-naesin-natda.html</link>
